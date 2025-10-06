@@ -1,0 +1,16 @@
+syntax="proto3"
+
+package order;
+
+service ProductService{
+    rpc GetLastOrder (OrderRequest) returns (OrderResponse);
+}
+
+message OrderRequest{
+    string user_id=1;
+}
+
+message OrderResponse{
+    string order_id=1;
+    string product_name=2;
+}

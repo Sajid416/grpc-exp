@@ -2,6 +2,8 @@ syntax="proto3";
 
 package product;
 
+option go_package = "./;productpb";
+
 service ProductService {
     rpc GetFavouriteProduct (ProductRequest) returns (ProductResponse);
 }
